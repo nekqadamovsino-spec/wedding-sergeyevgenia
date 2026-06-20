@@ -1,4 +1,4 @@
-const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyS3vdj1y6XhkD3XHz61AFOHLw-uuVGr21QM9bFiqhfJRNfkgVRi_0RSeUhnU7uywD9/exec";
+const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxZEPL7muyob62m68f9pJRTSblsQBE6ONLjiS5XmglACE9fE5cYQHH5lCSyMnX-K8l7/exec";
 
 const target = new Date("2026-07-18T14:00:00+03:00");
 
